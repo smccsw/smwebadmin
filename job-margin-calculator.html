@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-65TVHBEWNF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      wait_for_update: 500
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-65TVHBEWNF');
+  </script>
+  <meta name="description" content="See what extra labour, materials or time do to a fixed-price job. Free UK job margin calculator with no sign-up." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://smwebadmin.com/job-margin-calculator.html" />
+  <meta name="theme-color" content="#0f1419" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark' || saved === 'blend' || saved === 'twilight' || saved === 'reef' || saved === 'ember') {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="icon" href="images/favicon.ico?v=3" type="image/x-icon" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png?v=3" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png?v=3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png?v=3" />
+  <link rel="icon" type="image/png" sizes="192x192" href="images/android-chrome-192x192.png?v=3" />
+  <link rel="icon" type="image/png" sizes="512x512" href="images/android-chrome-512x512.png?v=3" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/business-tools.css" />
+  <title>Free Job Profit Margin &amp; Cost Overrun Calculator | SM Web &amp; Admin</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Free Job Profit Margin &amp; Cost Overrun Calculator | SM Web &amp; Admin" />
+  <meta property="og:description" content="See what extra labour, materials or time do to a fixed-price job. Free UK job margin calculator with no sign-up." />
+  <meta property="og:url" content="https://smwebadmin.com/job-margin-calculator.html" />
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="SM Web &amp; Admin home">
+        <img id="site-logo" src="images/logo-black.svg" data-logo-light="images/logo-black.svg" data-logo-dark="images/logo-white.svg" alt="SM Web &amp; Admin" width="168" height="84" />
+      </a>
+      <div class="header-tools">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">
+          <span class="theme-toggle__label">Colour swap</span>
+        </button>
+        <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+          <span class="nav-toggle-inner" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+      <nav id="main-nav" class="nav" aria-label="Main">
+        <a href="index.html#hero">Home</a>
+        <a href="index.html#services">What we offer</a>
+        <a href="business-tools.html">Business tools</a>
+        <a href="index.html#fit">Who we can help</a>
+        <a href="index.html#showcase">What you get</a>
+        <a href="index.html#process">How we work</a>
+        <a href="index.html#why">Why us?</a>
+        <a href="faq.html">FAQs</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-content business-tools">
+<section class="intro">
+<p class="eyebrow">Free job pricing tool</p>
+<h1>Will this quote survive an overrun?</h1>
+<p>See what extra time and materials do to a fixed-price job, and what you’d need to charge to keep your target margin.</p>
+<p class="hint">Use pounds before VAT. Include your own time and a fair share of overheads in the estimated cost. The calculator works locally in your browser; the calculation does not send your figures to a server.</p>
+</section>
+<div class="layout">
+<form id="form" class="panel" novalidate>
+<fieldset><legend>Your quote</legend>
+<div class="field"><label for="price">Quoted selling price (£)</label><input id="price" type="number" min="0.01" max="1000000" step=".01" inputmode="decimal" required></div>
+<div class="field"><label for="cost">Estimated total job cost (£)</label><input id="cost" type="number" min="0" max="1000000" step=".01" inputmode="decimal" required></div>
+<div class="field"><label for="margin">Target profit margin (%)</label><input id="margin" type="number" min="0" max="95" step=".01" inputmode="decimal" required></div>
+</fieldset>
+<fieldset><legend>What if it overruns?</legend>
+<div class="field"><label for="hours">Extra hours</label><input id="hours" type="number" min="0" max="10000" step=".01" inputmode="decimal" placeholder="0"></div>
+<div class="field"><label for="rate">Cost per extra hour (£)</label><input id="rate" type="number" min="0" max="10000" step=".01" inputmode="decimal" placeholder="0"></div>
+<div class="field"><label for="extra">Extra materials or other costs (£)</label><input id="extra" type="number" min="0" max="1000000" step=".01" inputmode="decimal" placeholder="0"></div>
+</fieldset>
+<div class="actions"><button class="button" type="submit">Check my quote</button><button class="button alt" id="example" type="button">Try an example</button></div>
+<p id="error" role="alert"></p>
+</form>
+<section id="results" class="panel results" aria-labelledby="result-title" aria-live="polite" aria-atomic="true">
+<h2 id="result-title">Your margin check</h2>
+<p id="placeholder">Enter your figures or try the example to see the effect of an overrun.</p>
+<div id="breakdown" hidden>
+<dl>
+<div><dt>Profit before overrun</dt><dd id="p0"></dd></div>
+<div><dt>Margin before overrun</dt><dd id="m0"></dd></div>
+<div><dt>Extra cost</dt><dd id="addition"></dd></div>
+<div><dt>Profit after overrun</dt><dd id="p1"></dd></div>
+<div><dt>Margin after overrun</dt><dd id="m1"></dd></div>
+<div><dt>Price for target margin, before overrun</dt><dd id="t0"></dd></div>
+<div><dt>Price for target margin, after overrun</dt><dd id="t1"></dd></div>
+</dl>
+<p class="notice" id="room"></p>
+</div>
+</section>
+</div>
+<section class="panel details">
+<h2>Profit margin and job costs</h2>
+<details><summary>What’s the difference between margin and markup?</summary><p>Margin is profit divided by the selling price. Markup is profit divided by cost. A job that costs £400 and sells for £500 has a 25% markup but a 20% margin. For a 25% margin, divide £400 by 0.75 and round up to £533.34.</p></details>
+<details><summary>What counts as an extra cost?</summary><p>Include any additional costs not in your original estimate: for example, extra time at your cost rate, another materials order, disposal or an extra trip. Use your cost rate, not what you charge the customer.</p></details>
+<details><summary>How much can I spend and still meet my target?</summary><p>At a fixed quote, multiply the selling price by one minus the target margin to find the maximum total cost. Subtract the revised cost to find how much is left. The calculator rounds the remaining allowance down to the nearest penny.</p></details>
+</section>
+<section class="panel cta">
+<h2>Keep track of more than one job</h2>
+<p>The £19 Job Price &amp; Profit Toolkit is an Excel download with a quote calculator, estimated and actual cost tracker, payment overview and a worked example.</p>
+<a class="button" href="https://payhip.com/b/1V7i3">See the £19 Excel toolkit</a> <p><a href="business-tools.html">See what the workbook includes</a></p>
+</section>
+<p class="hint foot">Illustrative calculations only. This tool does not calculate VAT or determine what you should charge.</p>
+<noscript><p>Enable JavaScript to use the calculator. Suggested price = total costs ÷ (1 − target margin as a decimal), rounded up to the nearest penny.</p></noscript>
+</main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><a href="business-tools.html">Business tools</a></p>
+      <p><a href="faq.html">FAQs</a></p>
+      <p><a href="cookie-policy.html">Cookie policy</a></p>
+      <p><a href="privacy-policy.html">Privacy policy</a></p>
+      <p><a href="#" data-cookie-action="settings">Cookie settings</a></p>
+      <p class="footer-copy">© <span id="copyright-year"></span> SM Web &amp; Admin. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie preferences" hidden>
+    <div class="cookie-banner__inner">
+      <p class="cookie-banner__title">Cookies</p>
+      <p class="cookie-banner__text">
+        We use optional analytics cookies (Google Analytics) to understand site usage. You can accept or reject analytics cookies.
+        <a href="cookie-policy.html">Read our cookie policy</a>.
+      </p>
+      <div class="cookie-banner__actions">
+        <button type="button" class="btn btn-primary cookie-banner__btn" data-cookie-action="accept">Accept analytics</button>
+        <button type="button" class="btn btn-secondary cookie-banner__btn" data-cookie-action="reject">Reject</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/main.js" defer></script>
+  <script src="js/cookie-consent.js" defer></script>
+  <script>document.getElementById('copyright-year').textContent=new Date().getFullYear();</script>
+<script>
+(function(){
+"use strict";
+const get=id=>document.getElementById(id);
+const ids=["price","cost","margin","hours","rate","extra"];
+const gbp=new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"});
+const money=n=>gbp.format(n/100);
+const pct=n=>new Intl.NumberFormat("en-GB",{maximumFractionDigits:2}).format(n)+"%";
+// Inputs are scaled to integers: pennies, hundredths of an hour, and basis points.
+function calculate(price,cost,margin,hours,rate,extra){
+  const added=Math.floor((hours*rate+50)/100)+extra;
+  const newCost=cost+added, remaining=Math.floor(price*(10000-margin)/10000)-newCost;
+  return {added,newCost,remaining,p0:price-cost,p1:price-newCost,
+    t0:Math.ceil(cost*10000/(10000-margin)),t1:Math.ceil(newCost*10000/(10000-margin))};
+}
+function render(){
+  const values={};
+  get("error").textContent="";
+  for(const id of ids) get(id).removeAttribute("aria-invalid");
+  for(const id of ids){
+    const input=get(id),value=input.valueAsNumber;
+    if(!input.validity.valid || (input.value!==""&&!Number.isFinite(value))){
+      input.setAttribute("aria-invalid","true");input.focus();
+      get("error").textContent="Check “"+input.labels[0].textContent+"”: enter a value within the allowed range, with up to two decimal places.";
+      get("breakdown").hidden=true;get("placeholder").hidden=false;return;
+    }
+    values[id]=Number.isFinite(value)?Math.round(value*100):0;
+  }
+  if(values.hours&&get("rate").value===""){
+    get("rate").setAttribute("aria-invalid","true");get("rate").focus();
+    get("error").textContent="Enter your cost per extra hour, or enter 0 if there is no additional labour cost.";
+    get("breakdown").hidden=true;get("placeholder").hidden=false;return;
+  }
+  const {price,cost,margin,hours,rate,extra}=values;
+  const {p0,p1,t0,t1,added,remaining}=calculate(price,cost,margin,hours,rate,extra);
+  for(const [id,val] of Object.entries({p0,p1,t0,t1,addition:added})) get(id).textContent=money(val);
+  get("m0").textContent=pct(100*p0/price);get("m1").textContent=pct(100*p1/price);
+  get("p1").classList.toggle("loss",p1<0);get("m1").classList.toggle("loss",p1<0);
+  get("room").textContent=remaining<0
+    ? "After the overrun, costs are "+money(-remaining)+" above the maximum for your target margin."
+    : remaining===0?"After the overrun, there’s no more room for cost increases at your target margin."
+    : "After the overrun, you have "+money(remaining)+" left for further costs and can still meet your target margin.";
+  get("breakdown").hidden=false;get("placeholder").hidden=true;
+}
+get("form").addEventListener("submit",event=>{event.preventDefault();render()});
+get("example").addEventListener("click",()=>{
+  for(const [id,value] of Object.entries({price:550,cost:400,margin:25,hours:2,rate:25,extra:15}))get(id).value=value;
+  render();
+});
+get("form").addEventListener("input",event=>{
+  event.target.removeAttribute("aria-invalid");get("error").textContent="";
+  get("breakdown").hidden=true;get("placeholder").hidden=false;
+});
+})();
+</script>
+</body>
+</html>
