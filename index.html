@@ -1,20 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-65TVHBEWNF"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', {
-      analytics_storage: 'denied',
-      wait_for_update: 500
-    });
-    gtag('js', new Date());
-    gtag('config', 'G-65TVHBEWNF');
-  </script>
   <meta name="google-site-verification" content="YmsCOtMnQNqX1y_f07VAyROQyqF5480UpU-FmcpBqG8" />
   <meta name="description" content="SM Web &amp; Admin — clear websites and practical business tools for sole traders and small businesses. Isle of Man web design, hosting, and UK-focused Excel toolkits." />
   <meta name="robots" content="index,follow" />
@@ -53,9 +41,9 @@
   <link rel="icon" type="image/png" sizes="192x192" href="images/android-chrome-192x192.png?v=3" />
   <link rel="icon" type="image/png" sizes="512x512" href="images/android-chrome-512x512.png?v=3" />
   <link rel="stylesheet" href="vendor/fontawesome/css/fontawesome.min.css" />
-  <link rel="stylesheet" href="vendor/fontawesome/css/solid.min.css" />
-  <link rel="stylesheet" href="vendor/fontawesome/css/brands.min.css" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="vendor/fontawesome/css/solid.min.css?v=20261224" />
+  <link rel="stylesheet" href="vendor/fontawesome/css/brands.min.css?v=20261224" />
+  <link rel="stylesheet" href="css/styles.css?v=20261224" />
   <link rel="stylesheet" href="css/business-tools.css" />
   <title>SM Web &amp; Admin — Web Design &amp; Business Tools</title>
   <script type="application/ld+json">
@@ -70,6 +58,14 @@
     "email": "hello@smwebadmin.com",
     "areaServed": ["Isle of Man", "United Kingdom"]
   }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "SM Web & Admin",
+  "url": "https://smwebadmin.com/"
+}
   </script>
 </head>
 <body>
@@ -169,12 +165,13 @@
         <h2>What you get</h2>
         <p class="section-intro">A site that works for your visitors and for you — clear, fast, and yours.</p>
         <div class="case-study">
+          <div class="case-study__preview">
           <a href="https://thereparatory.co.uk" class="mockup-card mockup-card--link case-study__media" target="_blank" rel="noopener noreferrer" aria-label="Visit The Reparatory website (opens in a new tab)">
             <div class="mockup-chrome">
               <span class="mockup-dot"></span><span class="mockup-dot"></span><span class="mockup-dot"></span>
             </div>
             <div class="mockup-screen mockup-screen--screenshot">
-              <img src="images/screenshots/thereparatory.gif" alt="The Reparatory website — scroll preview" class="mockup-screenshot" width="600" height="400" loading="lazy" onerror="this.parentElement.classList.add('mockup-screen--fallback')" />
+              <video id="case-study-video" class="mockup-screenshot" poster="images/screenshots/thereparatory-poster.webp" data-src="images/screenshots/thereparatory-preview.mp4" width="426" height="240" preload="none" muted playsinline loop aria-hidden="true"></video>
               <div class="mockup-screenshot-fallback" aria-hidden="true">
                 <span class="mockup-fallback-title">The Reparatory</span>
                 <span class="mockup-fallback-url">thereparatory.co.uk</span>
@@ -185,6 +182,8 @@
               <span class="mockup-overlay-url">thereparatory.co.uk</span>
             </span>
           </a>
+          <button type="button" class="case-study__preview-toggle" aria-controls="case-study-video" hidden>Play preview</button>
+          </div>
 
           <div class="case-study__content">
             <p class="case-study__kicker">Case study</p>
@@ -224,7 +223,7 @@
       <div class="section-inner">
         <h2>Business tools, without the faff.</h2>
         <p class="section-intro">We also make practical Excel tools for sole traders and small businesses. All are one-off downloads, designed to keep the paperwork simple.</p>
-        <div class="tools-grid"><article class="tools-card"><h3>Job Price &amp; Profit Toolkit</h3><p>Price jobs, compare estimated and actual costs, and see invoice balances.</p><span class="tools-price">£19</span><a class="btn btn-secondary" href="https://payhip.com/b/1V7i3">View on Payhip</a></article><article class="tools-card"><h3>Hourly Rate &amp; Overheads Calculator</h3><p>Work out a rate that covers your own pay, overheads and realistic billable hours.</p><span class="tools-price">£9</span><a class="btn btn-secondary" href="https://payhip.com/b/TbtQC">View on Payhip</a></article><article class="tools-card"><h3>Equipment &amp; Vehicle Maintenance Register</h3><p>Track assets, planned service and inspection dates or readings, and completed work.</p><span class="tools-price">£12</span><a class="btn btn-secondary" href="https://payhip.com/b/W9cfu">View on Payhip</a></article></div>
+        <div class="tools-grid"><article class="tools-card"><h3>Job Price &amp; Profit Toolkit</h3><p>Price jobs, compare estimated and actual costs, and see invoice balances.</p><span class="tools-price">£19</span><a class="btn btn-secondary" href="https://payhip.com/b/1V7i3" aria-label="View job profit toolkit on Payhip">View job profit toolkit</a></article><article class="tools-card"><h3>Hourly Rate &amp; Overheads Calculator</h3><p>Work out a rate that covers your own pay, overheads and realistic billable hours.</p><span class="tools-price">£9</span><a class="btn btn-secondary" href="https://payhip.com/b/TbtQC" aria-label="View hourly rate calculator on Payhip">View hourly rate calculator</a></article><article class="tools-card"><h3>Equipment &amp; Vehicle Maintenance Register</h3><p>Track assets, planned service and inspection dates or readings, and completed work.</p><span class="tools-price">£12</span><a class="btn btn-secondary" href="https://payhip.com/b/W9cfu" aria-label="View maintenance register on Payhip">View maintenance register</a></article></div>
         <div class="tools-cta"><a href="business-tools.html" class="btn btn-primary">Explore business tools</a><a href="job-margin-calculator.html" class="btn btn-secondary">Try the free job margin calculator</a></div>
         <p class="hint">Digital downloads via Payhip; final price shown at checkout.</p>
       </div>
@@ -262,14 +261,14 @@
         <a href="cookie-policy.html">Read our cookie policy</a>.
       </p>
       <div class="cookie-banner__actions">
-        <button type="button" class="btn btn-primary cookie-banner__btn" data-cookie-action="accept">Accept analytics</button>
-        <button type="button" class="btn btn-secondary cookie-banner__btn" data-cookie-action="reject">Reject</button>
+        <button type="button" class="btn btn-secondary cookie-banner__btn" data-cookie-action="accept">Accept analytics</button>
+        <button type="button" class="btn btn-secondary cookie-banner__btn" data-cookie-action="reject">Reject analytics</button>
       </div>
     </div>
   </div>
 
-  <script src="js/main.js" defer></script>
-  <script src="js/cookie-consent.js" defer></script>
+  <script src="js/main.js?v=20261224" defer></script>
+  <script src="js/cookie-consent.js?v=20261224" defer></script>
   <script>document.getElementById('copyright-year').textContent=new Date().getFullYear();</script>
 </body>
 </html>

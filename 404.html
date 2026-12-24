@@ -1,20 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-65TVHBEWNF"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', {
-      analytics_storage: 'denied',
-      wait_for_update: 500
-    });
-    gtag('js', new Date());
-    gtag('config', 'G-65TVHBEWNF');
-  </script>
   <meta name="robots" content="noindex" />
   <meta name="theme-color" content="#0f1419" />
   <link rel="icon" href="images/favicon.ico?v=3" type="image/x-icon" />
@@ -23,8 +11,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png?v=3" />
   <link rel="icon" type="image/png" sizes="192x192" href="images/android-chrome-192x192.png?v=3" />
   <link rel="icon" type="image/png" sizes="512x512" href="images/android-chrome-512x512.png?v=3" />
-  <link rel="manifest" href="site.webmanifest" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=20261224" />
+  <meta name="robots" content="noindex,follow" />
   <title>Page not found — SM Web &amp; Admin</title>
 </head>
 <body>
@@ -51,7 +39,7 @@
 
   <main class="page-content">
     <div class="content-block">
-      <h2>Page not found</h2>
+      <h1 class="policy-heading">Page not found</h1>
       <p>Sorry, the page you're looking for isn’t here. <a href="index.html">Return home</a>.</p>
     </div>
   </main>
@@ -74,13 +62,13 @@
         <a href="cookie-policy.html">Read our cookie policy</a>.
       </p>
       <div class="cookie-banner__actions">
-        <button type="button" class="btn btn-primary cookie-banner__btn" data-cookie-action="accept">Accept analytics</button>
-        <button type="button" class="btn btn-secondary cookie-banner__btn" data-cookie-action="reject">Reject</button>
+        <button type="button" class="btn btn-secondary cookie-banner__btn" data-cookie-action="accept">Accept analytics</button>
+        <button type="button" class="btn btn-secondary cookie-banner__btn" data-cookie-action="reject">Reject analytics</button>
       </div>
     </div>
   </div>
   <script>document.getElementById('copyright-year').textContent=new Date().getFullYear();</script>
-  <script src="js/cookie-consent.js" defer></script>
+  <script src="js/cookie-consent.js?v=20261224" defer></script>
   <script>(function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('main-nav');if(!t||!n)return;t.addEventListener('click',function(e){e.stopPropagation();var o=document.body.classList.toggle('nav-open');t.setAttribute('aria-expanded',o);t.setAttribute('aria-label',o?'Close menu':'Open menu');});n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('nav-open');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Open menu');});});document.addEventListener('click',function(e){if(!document.body.classList.contains('nav-open'))return;var x=e.target;if(n.contains(x)||t.contains(x))return;document.body.classList.remove('nav-open');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Open menu');});})();</script>
 </body>
 </html>

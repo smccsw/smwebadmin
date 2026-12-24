@@ -49,7 +49,8 @@ section[id] {
   scroll-margin-top: 8rem;
 }
 
-.page-content .content-block h3[id] {
+.page-content .content-block h3[id],
+.page-content .content-block .policy-subheading[id] {
   scroll-margin-top: 8rem;
 }
 
@@ -468,9 +469,8 @@ body.scroll-past-hero .hero-shapes .shape {
   z-index: 1;
   max-width: 680px;
   text-align: center;
-  opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+  opacity: 1;
+  transform: none;
 }
 
 body.hero-loaded .hero-content {
@@ -686,7 +686,7 @@ button.btn.btn-primary {
   font-size: 2rem;
   font-weight: 600;
   color: #4ba28a;
-  opacity: 0.6;
+  opacity: 1;
   margin-bottom: 0.5rem;
   line-height: 1;
 }
@@ -1135,12 +1135,18 @@ button.btn.btn-primary {
   border: 1px solid rgba(255, 255, 255, 0.06);
 }
 
-.content-block h2 {
+.content-block h2,
+.content-block .policy-heading {
   margin-bottom: 1rem;
   color: #e6e8eb;
 }
 
-.content-block h3 {
+.content-block .policy-heading {
+  font-size: 1.5em;
+}
+
+.content-block h3,
+.content-block .policy-subheading {
   margin-top: 1.5rem;
   margin-bottom: 0.5rem;
   font-size: 1.0625rem;
@@ -1174,11 +1180,13 @@ html[data-theme="light"] .content-block {
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
 }
 
-html[data-theme="light"] .content-block h2 {
+html[data-theme="light"] .content-block h2,
+html[data-theme="light"] .content-block .policy-heading {
   color: #1d5366;
 }
 
-html[data-theme="light"] .content-block h3 {
+html[data-theme="light"] .content-block h3,
+html[data-theme="light"] .content-block .policy-subheading {
   color: #0f1419;
 }
 
@@ -1205,11 +1213,13 @@ html[data-theme="blend"] .content-block {
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
 }
 
-html[data-theme="blend"] .content-block h2 {
+html[data-theme="blend"] .content-block h2,
+html[data-theme="blend"] .content-block .policy-heading {
   color: #1d5366;
 }
 
-html[data-theme="blend"] .content-block h3 {
+html[data-theme="blend"] .content-block h3,
+html[data-theme="blend"] .content-block .policy-subheading {
   color: #0f1419;
 }
 
@@ -1236,7 +1246,8 @@ html[data-theme="twilight"] .content-block {
   box-shadow: 0 12px 32px rgba(0, 8, 24, 0.45);
 }
 
-html[data-theme="twilight"] .content-block h2 {
+html[data-theme="twilight"] .content-block h2,
+html[data-theme="twilight"] .content-block .policy-heading {
   color: #b8d4f0;
 }
 
@@ -1259,7 +1270,8 @@ html[data-theme="reef"] .content-block {
   box-shadow: 0 12px 32px rgba(0, 20, 16, 0.5);
 }
 
-html[data-theme="reef"] .content-block h2 {
+html[data-theme="reef"] .content-block h2,
+html[data-theme="reef"] .content-block .policy-heading {
   color: #5ed4b8;
 }
 
@@ -1282,11 +1294,13 @@ html[data-theme="ember"] .content-block {
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
 }
 
-html[data-theme="ember"] .content-block h2 {
+html[data-theme="ember"] .content-block h2,
+html[data-theme="ember"] .content-block .policy-heading {
   color: #1d5366;
 }
 
-html[data-theme="ember"] .content-block h3 {
+html[data-theme="ember"] .content-block h3,
+html[data-theme="ember"] .content-block .policy-subheading {
   color: #0f1419;
 }
 
@@ -1342,7 +1356,9 @@ html[data-theme="ember"] .content-block a:hover {
 }
 
 .cookie-banner__text a {
-  color: #4ba28a;
+  color: #88d7bf;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .cookie-banner__text a:hover {
@@ -1350,7 +1366,7 @@ html[data-theme="ember"] .content-block a:hover {
 }
 
 html[data-theme="light"] .cookie-banner__text a {
-  color: #4ba28a;
+  color: #88d7bf;
 }
 
 html[data-theme="light"] .cookie-banner__text a:hover {
@@ -1701,6 +1717,7 @@ html[data-theme="light"] .service-card p {
 }
 
 html[data-theme="light"] .service-num {
+  color: #1d5366;
   opacity: 1;
 }
 
@@ -2511,4 +2528,36 @@ html[data-theme="ember"] .cookie-banner__btn.btn-secondary:hover {
   border-color: #4ba28a;
   background: rgba(75, 162, 138, 0.16);
   background-color: rgba(75, 162, 138, 0.16);
+}
+
+/* Accessible content links and lazy case-study playback. */
+.content-block p a:not(.btn),
+.content-block li a:not(.btn) {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.case-study__preview {
+  position: relative;
+  min-width: 0;
+}
+
+.case-study__preview-toggle {
+  position: absolute;
+  bottom: .5rem;
+  right: .5rem;
+  z-index: 2;
+  background: #141c21;
+  color: #fff;
+  border: 1px solid #a0c7bd;
+  border-radius: 6px;
+  font: inherit;
+  font-size: .8rem;
+  padding: .35rem .65rem;
+  cursor: pointer;
+}
+
+.case-study__preview-toggle:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
 }
