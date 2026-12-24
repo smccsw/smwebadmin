@@ -75,6 +75,37 @@
   }
   initHero();
 
+  // Play the existing scroll preview only when it is visible.
+  var preview = document.getElementById('case-study-video');
+  var previewToggle = document.querySelector('.case-study__preview-toggle');
+  if (preview && previewToggle) {
+    var previewPaused = reducedMotion;
+    function syncPreview() { previewToggle.textContent = preview.paused ? 'Play preview' : 'Pause preview'; }
+    function playPreview() {
+      if (!preview.src) preview.src = preview.dataset.src;
+      preview.play().catch(syncPreview);
+    }
+    preview.addEventListener('play', syncPreview);
+    preview.addEventListener('pause', syncPreview);
+    preview.addEventListener('error', function () {
+      previewToggle.hidden = true;
+      preview.parentElement.classList.add('mockup-screen--fallback');
+    });
+    previewToggle.hidden = false;
+    previewToggle.addEventListener('click', function () {
+      if (preview.paused) { previewPaused = false; playPreview(); }
+      else { previewPaused = true; preview.pause(); }
+    });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting && !previewPaused) playPreview();
+          else preview.pause();
+        });
+      }, {threshold: 0.15}).observe(preview);
+    }
+  }
+
   // Scroll-linked: fade hero shapes when scrolled past hero
   var hero = document.querySelector('.hero');
   if (hero && !reducedMotion) {
