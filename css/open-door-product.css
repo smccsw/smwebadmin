@@ -1,6 +1,9 @@
 /* Product page only; uses the support and privacy pages' existing palette. */
 .od-hero,.od-shots{display:grid;gap:clamp(1.25rem,4vw,3.5rem);align-items:center}
 .od-hero{grid-template-columns:minmax(0,1fr) minmax(12rem,20rem);padding-block:clamp(1.6rem,5vw,3.8rem)}
+.od-facebook{display:inline-flex;align-items:center;gap:.65rem;max-width:100%;min-height:44px;padding:.5rem .8rem;background:var(--paper);border:1px solid var(--line);border-radius:10px;color:var(--brand);font-weight:650;text-decoration:none}
+.od-facebook:hover{border-color:var(--brand);text-decoration:underline}
+.od-facebook .fa-brands{flex-shrink:0;color:#0866ff;font-family:"Font Awesome 6 Brands";font-size:1.4rem;font-weight:400;line-height:1}
 .od-status{display:inline-block;padding:.35rem .9rem;border:1px solid #a7c5b6;border-radius:99px;background:#e5f0e8;color:var(--brand);font-weight:700}
 .od-product figure{margin:0;text-align:center}
 .od-product figure img{width:100%;max-width:19rem;height:auto;margin-inline:auto;background:var(--paper);border:1px solid var(--line);border-radius:1.2rem;box-shadow:0 .65rem 1.4rem rgba(29,83,71,.12)}
