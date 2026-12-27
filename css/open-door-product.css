@@ -1,0 +1,18 @@
+/* Product page only; uses the support and privacy pages' existing palette. */
+.od-hero,.od-shots{display:grid;gap:clamp(1.25rem,4vw,3.5rem);align-items:center}
+.od-hero{grid-template-columns:minmax(0,1fr) minmax(12rem,20rem);padding-block:clamp(1.6rem,5vw,3.8rem)}
+.od-status{display:inline-block;padding:.35rem .9rem;border:1px solid #a7c5b6;border-radius:99px;background:#e5f0e8;color:var(--brand);font-weight:700}
+.od-product figure{margin:0;text-align:center}
+.od-product figure img{width:100%;max-width:19rem;height:auto;margin-inline:auto;background:var(--paper);border:1px solid var(--line);border-radius:1.2rem;box-shadow:0 .65rem 1.4rem rgba(29,83,71,.12)}
+.od-product figcaption{margin-top:.65rem;color:var(--muted);font-size:.92rem}
+.od-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-block:1.2rem}
+.od-shots{grid-template-columns:repeat(2,minmax(0,1fr));max-width:46rem;margin:2rem auto;align-items:start}
+@media (max-width:42rem){
+ .od-hero,.od-features{grid-template-columns:1fr}
+ .od-hero-shot img{max-width:15rem}
+}
+@media (max-width:27rem){
+ .od-shots{grid-template-columns:1fr}
+ .od-product figure img{max-width:17rem}
+}
+#preview{scroll-margin-top:1.25rem}
