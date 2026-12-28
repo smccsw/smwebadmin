@@ -11,19 +11,6 @@
   --tools-alert: #ffd4c0;
   color: var(--tools-text);
 }
-html[data-theme="light"] .business-tools,
-html[data-theme="blend"] .business-tools,
-html[data-theme="ember"] .business-tools {
-  --tools-bg: #f1f5f4;
-  --tools-panel: #fff;
-  --tools-text: #182d30;
-  --tools-muted: #45555a;
-  --tools-border: #cad9d6;
-  --tools-accent: #00695c;
-  --tools-alert: #9c3a33;
-}
-html[data-theme="twilight"] .business-tools { --tools-bg: #121c2e; --tools-panel:#1a2940; }
-html[data-theme="reef"] .business-tools { --tools-bg: #142824; --tools-panel:#203b32; }
 .business-tools h1,.business-tools h2,.business-tools h3,
 .business-tools dt,.business-tools label,.business-tools legend { color: var(--tools-text); }
 .business-tools p { color:var(--tools-muted); }
