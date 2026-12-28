@@ -24,16 +24,6 @@
   <meta name="twitter:description" content="SM Web &amp; Admin — clear websites and practical business tools for sole traders and small businesses. Isle of Man web design, hosting, and UK-focused Excel toolkits." />
   <meta name="twitter:image" content="https://smwebadmin.com/images/logo-black.png?v=1" />
   <meta name="twitter:image:alt" content="SM Web &amp; Admin logo" />
-  <script>
-    (function () {
-      try {
-        var saved = localStorage.getItem('theme');
-        if (saved === 'light' || saved === 'dark' || saved === 'blend' || saved === 'twilight' || saved === 'reef' || saved === 'ember') {
-          document.documentElement.dataset.theme = saved;
-        }
-      } catch (e) {}
-    })();
-  </script>
   <link rel="icon" href="images/favicon.ico?v=3" type="image/x-icon" />
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png?v=3" />
   <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png?v=3" />
@@ -43,8 +33,8 @@
   <link rel="stylesheet" href="vendor/fontawesome/css/fontawesome.min.css" />
   <link rel="stylesheet" href="vendor/fontawesome/css/solid.min.css?v=20261224" />
   <link rel="stylesheet" href="vendor/fontawesome/css/brands.min.css?v=20261224" />
-  <link rel="stylesheet" href="css/styles.css?v=20261224" />
-  <link rel="stylesheet" href="css/business-tools.css" />
+  <link rel="stylesheet" href="css/styles.css?v=20261228" />
+  <link rel="stylesheet" href="css/business-tools.css?v=20261228" />
   <title>SM Web &amp; Admin — Web Design &amp; Business Tools</title>
   <script type="application/ld+json">
   {
@@ -74,12 +64,9 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="index.html" class="logo" aria-label="SM Web &amp; Admin home">
-        <img id="site-logo" src="images/logo-black.svg" data-logo-light="images/logo-black.svg" data-logo-dark="images/logo-white.svg" alt="SM Web &amp; Admin" width="168" height="84" />
+        <img src="images/logo-white.svg" alt="SM Web &amp; Admin" width="168" height="84" />
       </a>
       <div class="header-tools">
-        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">
-          <span class="theme-toggle__label">Colour swap</span>
-        </button>
         <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
           <span class="nav-toggle-inner" aria-hidden="true"><span></span><span></span><span></span></span>
         </button>
@@ -279,7 +266,7 @@
     </div>
   </div>
 
-  <script src="js/main.js?v=20261224" defer></script>
+  <script src="js/main.js?v=20261228" defer></script>
   <script src="js/cookie-consent.js?v=20261224" defer></script>
   <script>document.getElementById('copyright-year').textContent=new Date().getFullYear();</script>
 </body>
